@@ -1,7 +1,8 @@
 {
   "reklamSeviye": 11,
   "reklamDakika": 30,
-  "reklamSaniye": 600,
+  "reklamSaniye": 300,
+  "odulluSaniye": 0,
   "reklamBolum": 4,
   "reklamsizTeklif": 3,
   "can": 3,
